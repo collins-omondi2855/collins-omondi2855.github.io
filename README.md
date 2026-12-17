@@ -16,7 +16,7 @@ Home section
 ~Contact Form
 How to access the website
 ~Live portfolio URL: https://collins-omondi2855.github.io/
-~GitHub repository URL: 
+~GitHub repository URL: https://github.com/collins-omondi2855/collins-omondi2855.github.io
 The website can be accessed through the GitHub pages link provided below
 Author
 ~Collins Omondi
