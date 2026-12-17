@@ -1,0 +1,122 @@
+body{
+    background: linear-gradient(to bottom, rgb(2, 2, 12), #222);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    image-resolution: 50px;
+    
+}
+
+p{
+    
+    color: white;
+}
+
+h1{
+    color: blue;
+    border-style:inset;
+    border-color: blue;
+    border-radius: 5px;
+    padding: 2px;
+    display: inline-block;
+}
+
+.label{
+    color: purple;
+}
+
+.input{
+    border-color: blue;
+}
+
+#subheading{
+    color:blue;
+}
+.profile-pic{
+    width: 200px;
+    
+    position-area: center;
+}
+.contact-links{
+    display: flex;
+    gap: 12px
+    flex: wrapwrap;
+    margin-top: 10px;
+}
+.contact-button{
+    background-color: aqua;
+    color: black;
+    padding: 2px;
+    border: sollid;
+    border-radius: 5px;
+}
+html {
+    scroll-behavior: smooth;
+}
+nav{
+    background-color: #222;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+    gap: 25px;
+    text-align: center;
+}
+section{
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+section p{
+    max-width: 500px;
+    margin: 15px auto;
+    line-height: 1.8;
+    text-align: center;
+}
+.profile-pic{
+    border-color: rgb(99, 15, 235);
+    border-radius: 20px;
+    width: 200px;
+    height: 200px;
+    border-style: solid;
+}
+ol{
+    color: white;
+}
+footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+footer p{
+    line-height: 1.6;
+}
+.social-links{
+    margin: 20px 0;
+}
+.social- links a{
+    color: white;
+    margin:0 12px;
+}
+.social-links a:hover{
+    color: orange
+}
+.copyright{
+    border-top: 1px colid gray;
+    padding-top: 15px;
+
+}
+.message{
+    width: 300px;
+    height: 150px;
+}
